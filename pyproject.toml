@@ -1,0 +1,26 @@
+[project]
+name = "local-models"
+version = "0.1.0"
+description = "Run, fine-tune (SFT/LoRA) and RL-train Hugging Face models locally with transformers + TRL."
+readme = "README.md"
+authors = [
+    {name = "ervikassingh",email = "mail.ervikassingh@gmail.com"}
+]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "torch (>=2.15.0,<3.0.0)",
+    "transformers (>=5.26.0,<6.0.0)",
+    "accelerate (>=1.16.0,<2.0.0)",
+    "datasets (>=5.2.0,<6.0.0)",
+    "trl[math-verify] (>=1.19.0,<2.0.0)",
+    "peft (>=0.13.0)",
+    # Apple Silicon only: MLX-native inference/LoRA fine-tuning (alternative to Unsloth on Mac).
+    "mlx-lm (>=0.20.0) ; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[tool.poetry]
+packages = [{include = "local_models", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

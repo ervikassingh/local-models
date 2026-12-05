@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+.huggingface/
+hf_token*
+
+# Models, checkpoints and training artifacts
+outputs/
+checkpoints/
+runs/
+wandb/
+logs/
+lightning_logs/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+
+# Hugging Face / dataset caches
+.cache/
+hf_cache/
+data/
+datasets/
+mlx_model*/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+.cursor/
