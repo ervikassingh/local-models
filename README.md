@@ -47,7 +47,9 @@ brew install python@3.12
 poetry env use $(brew --prefix python@3.12)/bin/python3.12
 poetry install
 
-# 3. (Optional) log in for gated models / pushing to the Hub
+# 3. (Optional) token for gated models / pushing to the Hub.
+# Put HF_TOKEN=hf_... in .env (git-ignored). Scripts load it automatically.
+# Or log in once for the CLI:
 poetry run hf auth login
 ```
 
